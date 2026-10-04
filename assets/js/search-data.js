@@ -79,7 +79,7 @@ ninja.data = [{
           section: "News",},{id: "news-gave-a-talk-on-the-use-of-neural-operators-in-science-at-the-ai-for-scientists-and-engineers-summer-academy-2026-at-the-university-of-michigan",
           title: 'Gave a talk on the use of neural operators in science at the...',
           description: "",
-          section: "News",},{id: "news-gave-a-talk-on-in-span-learning-adapting-reduced-order-models-using-their-own-predictions-at-the-applied-mathematics-and-machine-learning-seminar-series-at-texas-tech-university",
+          section: "News",},{id: "news-gave-a-talk-on-in-span-learning-adapting-reduced-order-models-using-their-own-predictions-virtually-at-the-applied-mathematics-and-machine-learning-seminar-series-at-texas-tech-university",
           title: 'Gave a talk on In-Span Learning: adapting reduced-order models using their own predictions...',
           description: "",
           section: "News",},{id: "projects-project-1",
